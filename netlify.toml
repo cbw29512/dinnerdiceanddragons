@@ -2,7 +2,8 @@
 [build]
   command = "npm run build:netlify"
   publish = "dist"
-  ignore = "node scripts/netlify-ignore.mjs"
+  # Force this production build: the e94599c deploy was canceled as "no content change".
+  ignore = "false"
 
 [build.environment]
   NODE_VERSION = "22"
